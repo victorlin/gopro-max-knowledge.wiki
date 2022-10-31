@@ -1,0 +1,1 @@
+Welcome to the wiki! This is where various information across the internet come together in an organized knowledge base.
